@@ -3,7 +3,7 @@
 ## About Me
 - B.Tech CSE Student at **K.R. Mangalam University, Gurugram** (Batch `2026–2030` | Roll No: `2601010168`)
 - Currently learning: Linux/macOS shell scripting, Git/GitHub workflows, REST APIs, and Python
-- Interested in: `[Chosen Specialisation Interest — e.g., Full-Stack Development / Data Science / Cybersecurity / AI-ML]`
+- Interested in: **Cybersecurity (Track C)** — Ethical Hacking, Networking & Linux Security
 
 ## Technical Skills
 
